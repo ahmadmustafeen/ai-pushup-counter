@@ -4,6 +4,9 @@ An AI-powered push-up counter built with Python, YOLO Pose, and OpenCV.
 
 This project uses computer vision to detect human body landmarks, calculate elbow angles, and count push-up repetitions based on body movement.
 
+<img width="1363" height="719" alt="project" src="https://github.com/user-attachments/assets/99d99bdf-b658-437e-a65b-701bc44201f9" />
+
+
 The goal is to explore how pose estimation can be used to recognize exercise movements without requiring wearable devices or additional sensors.
 
 ## Demo
